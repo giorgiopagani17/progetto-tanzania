@@ -4,7 +4,7 @@
       <div class="footer__top">
         <div>
           <div class="brand">
-            <span class="brand__mark" aria-hidden="true" />
+            <img class="brand__logo" src="logo.png" alt="Logo" aria-hidden="true" />
             <span class="brand__name">{{ org.name }}</span>
           </div>
           <h2>Un gesto semplice, un futuro diverso in Tanzania.</h2>
@@ -97,6 +97,6 @@ $footer-muted: #d8cfb4;
   &__bottom { border-top: 1px solid $muted; margin-top: 44px; padding-top: 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: $footer-muted; }
 }
 .brand { display: flex; align-items: center; gap: 12px;
-  &__mark { width: 44px; height: 44px; border-radius: 14px; background: $secondary; }
+  &__logo { width: 44px; height: 44px; border-radius: 12px; background: $secondary; }
   &__name { font-family: $font-serif; font-size: 22px; font-weight: 600; } }
 </style>

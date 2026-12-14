@@ -2,7 +2,7 @@
   <header class="site-header" :class="{ 'is-scrolled': scrolled }">
     <div class="container site-header__inner">
       <router-link :to="{ path: '/' }" class="brand">
-        <img class="brand__logo" src="logo.png" alt="Logo" aria-hidden="true" />
+        <img class="brand__logo" src="logo-no-background.png" alt="Logo" aria-hidden="true" />
         <span class="brand__name">{{ org.name }}</span>
       </router-link>
       <nav class="site-header__nav" aria-label="Principale">
@@ -75,7 +75,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll));
 }
 .brand {
   display: flex; align-items: center; gap: 12px; color: $dark; text-decoration: none;
-  &__logo { width: 48px; height: 48px; border-radius: 12px; }
+  &__logo { width: 44px; height: 44px; border-radius: 12px; }
   &__name { font-family: $font-serif; font-size: 20px; font-weight: 600; }
 }
 </style>
