@@ -32,9 +32,7 @@
        <div>
           <h4>Naviga</h4>
           <router-link to="/">Home</router-link>
-          <router-link :to="{ path: '/'}">Progetti</router-link>
           <router-link to="/cosa-abbiamo-fatto">Cosa abbiamo fatto</router-link>
-          <router-link :to="{ path: '/'}">Storie dal campo</router-link>
         </div>
         <div>
           <h4>Trasparenza</h4>

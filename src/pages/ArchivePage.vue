@@ -13,18 +13,20 @@
       </div>
     </section>
 
-    <section class="container section">
-      <div class="eyebrow">Cronologia</div>
-      <h2 class="mb">Le tappe del nostro lavoro</h2>
-      <q-btn-toggle v-model="filter" unelevated rounded no-caps class="filters" toggle-color="primary"
-                    color="white" text-color="dark" :options="filters" />
-      <div v-for="(t, i) in timeline" :key="i" class="tl">
-        <div class="eyebrow">{{ t.date }}</div>
-        <article class="surface-card tl__card">
-          <h3>{{ t.title }}</h3>
-          <p class="muted">{{ t.description }}</p>
-          <div class="tl__chips"><span v-for="c in t.chips" :key="c" class="chip">{{ c }}</span></div>
-        </article>
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow">Cronologia</div>
+        <h2 class="mb">Le tappe del nostro lavoro</h2>
+        <q-btn-toggle v-model="filter" unelevated rounded no-caps class="filters" toggle-color="primary"
+                      color="white" text-color="dark" :options="filters" />
+        <div v-for="(t, i) in timeline" :key="i" class="tl">
+          <div class="eyebrow">{{ t.date }}</div>
+          <article class="surface-card tl__card">
+            <h3>{{ t.title }}</h3>
+            <p class="muted">{{ t.description }}</p>
+            <div class="tl__chips"><span v-for="c in t.chips" :key="c" class="chip">{{ c }}</span></div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -81,6 +83,7 @@ const filters = [
 .mb { margin: 12px 0 32px; }
 .filters { margin-bottom: 40px; flex-wrap: wrap; gap: 10px; :deep(.q-btn) { border: 1.5px solid #d8cfb4; min-height: 44px; } }
 .tl { display: grid; grid-template-columns: 170px 1fr; gap: 28px; margin-bottom: 24px; align-items: start;
+  &:last-child { margin-bottom: 0; }
   @media (max-width: $breakpoint-sm-max) { grid-template-columns: 1fr; gap: 10px; }
   &__card { padding: 24px; h3 { margin-bottom: 10px; } p { margin: 0 0 16px; font-size: 16px; } }
   &__chips { display: flex; flex-wrap: wrap; gap: 10px; } }

@@ -4,6 +4,8 @@
 import { defineConfig } from '#q-app';
 import { fileURLToPath } from 'url';
 
+const repoName = process.env.GITHUB_REPOSITORY?.split('/')[1]
+
 export default defineConfig((ctx) => {
   return {
     // https://v2.quasar.dev/quasar-cli-vite/prefetch-feature
@@ -32,6 +34,10 @@ export default defineConfig((ctx) => {
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#build
     build: {
+      publicPath: process.env.GITHUB_ACTIONS
+        ? `/${repoName}/`
+        : '/',
+
       alias: {
         '@': fileURLToPath(new URL('./src', import.meta.url)),
       },
@@ -120,7 +126,7 @@ export default defineConfig((ctx) => {
       // directives: [],
 
       // Quasar plugins
-      plugins: [],
+      plugins: ['Notify'],
     },
 
     // animations: 'all', // --- includes all animations
