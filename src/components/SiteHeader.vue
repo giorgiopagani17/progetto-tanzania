@@ -2,12 +2,13 @@
   <header class="site-header" :class="{ 'is-scrolled': scrolled }">
     <div class="container site-header__inner">
       <router-link :to="{ path: '/' }" class="brand">
-        <span class="brand__mark" aria-hidden="true" />
+        <img class="brand__logo" src="logo.png" alt="Logo" aria-hidden="true" />
         <span class="brand__name">{{ org.name }}</span>
       </router-link>
       <nav class="site-header__nav" aria-label="Principale">
         <router-link :to="{ path: '/' }">Home</router-link>
-        <router-link :to="{ path: '/cosa-abbiamo-fatto' }">Cosa abbiamo fatto</router-link>
+        <router-link :to="{ path: '/progetti' }">Progetti</router-link>
+        <router-link :to="{ path: '/storia' }">Storia</router-link>
         <q-btn unelevated rounded no-caps color="secondary" text-color="dark" class="btn-brand"
                label="Dona" :to="{ path: '/', hash: '#dona' }" />
       </nav>
@@ -74,7 +75,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll));
 }
 .brand {
   display: flex; align-items: center; gap: 12px; color: $dark; text-decoration: none;
-  &__mark { width: 40px; height: 40px; border-radius: 12px; background: $primary; }
+  &__logo { width: 48px; height: 48px; border-radius: 12px; }
   &__name { font-family: $font-serif; font-size: 20px; font-weight: 600; }
 }
 </style>

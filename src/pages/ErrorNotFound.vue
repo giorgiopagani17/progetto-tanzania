@@ -16,7 +16,7 @@
         <q-btn unelevated rounded no-caps color="primary" class="btn-brand"
                label="Torna alla home" to="/" />
         <q-btn outline rounded no-caps color="primary" class="btn-brand"
-               label="Cosa abbiamo fatto" to="/cosa-abbiamo-fatto" />
+               label="Cosa abbiamo fatto" to="/progetti" />
       </div>
     </div>
   </main>

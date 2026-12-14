@@ -8,12 +8,17 @@ const routes: RouteRecordRaw[] = [
       {
         path: '',
         name: 'home',
-        component: () => import('@/pages/IndexPage.vue'),
+        component: () => import('@/pages/HomePage.vue'),
       },
       {
-        path: 'cosa-abbiamo-fatto',
-        name: 'archive',
-        component: () => import('@/pages/ArchivePage.vue'),
+        path: 'progetti',
+        name: 'projects',
+        component: () => import('@/pages/ProjectsPage.vue'),
+      },
+      {
+        path: 'storia',
+        name: 'history',
+        component: () => import('@/pages/HistoryPage.vue'),
       },
     ],
   },

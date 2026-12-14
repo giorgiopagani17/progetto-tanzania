@@ -211,7 +211,7 @@
             color="primary"
             class="btn-brand"
             label="Leggi tutta la storia"
-            href="#"
+            href="/storia"
           />
         </div>
       </div>
