@@ -15,8 +15,6 @@ export const bank = {
   bankName: '[NOME BANCA]',
 };
 
-export const amounts = ['€ [XX]', '€ [XX]', '€ [XX]', '€ [XX]', '€ [XX]', 'Altro'];
-
 export const impact = [
   { value: '[N]', label: 'persone sostenute' },
   { value: '[N]', label: 'villaggi raggiunti' },
