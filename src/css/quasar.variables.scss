@@ -1,25 +1,28 @@
-// Quasar Sass (& SCSS) Variables
-// --------------------------------------------------
-// To customize the look and feel of this app, you can override
-// the Sass/SCSS variables found in Quasar's source Sass/SCSS files.
+// Quasar le inietta in ogni <style lang="scss"> dei componenti.
+// Brand palette
+$primary: #526b3c; // Olive Green
+$secondary: #d9a441; // Ochre
+$accent: #e6c77a; // Sand
+$dark: #34372b; // Earth Brown (testi, al posto del nero)
+$positive: #526b3c;
+$info: #526b3c;
+$warning: #d9a441;
+$negative: #a4422b;
 
-// Check documentation for full list of Quasar variables
+// Token aggiuntivi (usabili come $nome negli SCSS)
+$ivory: #f4f0e5; // sfondo
+$ivory-deep: #efe8d3;
+$paper: #fffbf2;
+$line: #e3dbc4;
+$muted: #5a5d4c; // testo secondario, contrasto 5.9:1 su ivory
 
-// Your own variables (that are declared here) and Quasar's own
-// ones will be available out of the box in your .vue/.scss/.sass files
+$radius-sm: 12px;
+$radius-md: 20px;
+$radius-lg: 28px;
+$radius-xl: 36px;
 
-// It's highly recommended to change the default colors
-// to match your app's branding.
-// Tip: Use the "Theme Builder" on Quasar's documentation website.
+$font-serif: 'Fraunces', Georgia, serif;
+$font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+$typography-font-family: $font-sans;
 
-$primary: #1976d2;
-$secondary: #26a69a;
-$accent: #9c27b0;
-
-$dark: #1d1d1d;
-$dark-page: #121212;
-
-$positive: #21ba45;
-$negative: #c10015;
-$info: #31ccec;
-$warning: #f2c037;
+$button-rounded-border-radius: 999px;
