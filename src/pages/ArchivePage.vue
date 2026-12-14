@@ -43,12 +43,14 @@
       </div>
     </section>
 
-    <section class="container cta-wrap">
-      <div class="cta">
-        <h2>Aiutaci a scrivere la prossima tappa</h2>
-        <p>[Invito a donare con bonifico.]</p>
-        <q-btn unelevated rounded no-caps color="secondary" text-color="dark" class="btn-brand"
-               label="Vai ai dati per donare" :to="{ path: '/'}" />
+    <section class="section">
+      <div class="container">
+        <div class="cta">
+          <h2>Aiutaci a scrivere la prossima tappa</h2>
+          <p>[Invito a donare con bonifico.]</p>
+          <q-btn unelevated rounded no-caps color="secondary" text-color="dark" class="btn-brand"
+                label="Vai ai dati per donare" :to="{ path: '/'}" />
+        </div>
       </div>
     </section>
   </q-page>
@@ -92,7 +94,6 @@ const filters = [
   > * { margin-bottom: 24px; }
   @media (max-width: $breakpoint-sm-max) { column-count: 2; }
   @media (max-width: $breakpoint-xs-max) { column-count: 1; } }
-.cta-wrap { padding-bottom: 96px; }
 .cta { background: $primary; color: $ivory; border-radius: $radius-xl; padding: 56px 28px; text-align: center;
   h2 { color: $ivory; max-width: 16em; margin: 0 auto 16px; } p { margin: 0 auto 28px; } }
 </style>
