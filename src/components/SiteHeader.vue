@@ -128,6 +128,7 @@ watch(() => $q.screen.lt.md, (isMobile) => {
     position: relative;
     display: flex; flex-direction: column; gap: 4px;
     padding: 24px;
+    border-top: 1px solid $line;
     background: $ivory;
     border-radius: 0 0 $radius-lg $radius-lg;
     box-shadow: 0 22px 30px -14px rgba($dark, .22);
