@@ -4,7 +4,7 @@
       <div class="footer__top">
         <div>
           <div class="brand">
-            <img class="brand__logo" src="logo.png" alt="Logo" aria-hidden="true" />
+            <img class="brand__logo" src="@/assets/logo.png" alt="Logo" aria-hidden="true" />
             <span class="brand__name">{{ org.name }}</span>
           </div>
           <h2>Un gesto semplice, un futuro diverso in Tanzania.</h2>

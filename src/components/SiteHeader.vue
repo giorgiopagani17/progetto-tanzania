@@ -2,7 +2,7 @@
   <header class="site-header" :class="{ 'is-scrolled': scrolled, 'is-open': open }">
     <div class="container site-header__inner">
       <router-link :to="{ path: '/' }" class="brand">
-        <img class="brand__logo" src="/logo-no-background.png" alt="" />
+        <img class="brand__logo" src="@/assets/logo-no-background.png" alt="" />
         <span class="brand__name">{{ org.name }}</span>
       </router-link>
 
