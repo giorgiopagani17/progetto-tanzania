@@ -108,12 +108,12 @@ watch(() => $q.screen.lt.md, (isMobile) => {
   // Hamburger: stesso stile dei pulsanti icona (copia IBAN): bordo olive, angoli arrotondati
   &__toggle {
     display: none;
-    width: 48px; height: 48px; min-height: 48px; padding: 0;
+    width: 40px; height: 40px; min-height: 40px;
     color: $primary;
-    font-size: 16px;
+    font-size: 14px;
     border: 1.5px solid $primary;
     border-radius: $radius-sm;
-    :deep(.q-focus-helper) { display: none; } // niente cerchio grigio al tocco
+    :deep(.q-focus-helper) { display: none; }
     &:hover, &:active { background: $ivory-deep; }
     @media (max-width: $breakpoint-sm-max) { display: inline-flex; }
   }
@@ -137,6 +137,7 @@ watch(() => $q.screen.lt.md, (isMobile) => {
     display: flex; align-items: center; min-height: 52px; padding: 0 16px;
     border-radius: $radius-sm;
     color: $dark; font-size: 18px; font-weight: 500; text-decoration: none;
+    font-size: 16px;
     &:hover { background: $ivory-deep; }
     &.router-link-exact-active { background: $primary; color: $ivory; font-weight: 700; }
   }

@@ -17,8 +17,13 @@
       <div class="container">
         <div class="eyebrow">Cronologia</div>
         <h2 class="mb">Le tappe del nostro lavoro</h2>
-        <q-btn-toggle v-model="filter" unelevated rounded no-caps class="filters" toggle-color="primary"
-                      color="white" text-color="dark" :options="filters" />
+        <div class="filters" role="group" aria-label="Filtra per ambito">
+          <q-btn v-for="f in filters" :key="f.value" unelevated rounded no-caps
+            :color="filter === f.value ? 'primary' : 'white'"
+            :text-color="filter === f.value ? 'white' : 'dark'"
+            :label="f.label" :aria-pressed="filter === f.value"
+            @click="filter = f.value" />
+        </div>
         <div v-for="(t, i) in timeline" :key="i" class="tl">
           <div class="eyebrow">{{ t.date }}</div>
           <article class="surface-card tl__card">
@@ -83,7 +88,17 @@ const filters = [
   &__back { color: $primary; font-weight: 600; text-decoration: none; display: inline-block; margin-bottom: 28px; } }
 .stats { padding: 56px 0; &__num { font-family: $font-serif; font-size: clamp(2.75rem, 5vw, 3.5rem); line-height: 1; color: $accent; } p { margin: 10px 0 0; } }
 .mb { margin: 12px 0 32px; }
-.filters { margin-bottom: 40px; flex-wrap: wrap; gap: 10px; :deep(.q-btn) { border: 1.5px solid #d8cfb4; min-height: 44px; } }
+.filters { 
+  margin-bottom: 40px; 
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; 
+  :deep(.q-btn) {
+    min-height: 44px; padding: 0 20px;
+    border: 1.5px solid #d8cfb4;
+    &.bg-primary { border-color: $primary; }   // il filtro attivo ha il bordo Olive
+  }
+}
 .tl { display: grid; grid-template-columns: 170px 1fr; gap: 28px; margin-bottom: 24px; align-items: start;
   &:last-child { margin-bottom: 0; }
   @media (max-width: $breakpoint-sm-max) { grid-template-columns: 1fr; gap: 10px; }
