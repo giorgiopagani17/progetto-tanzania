@@ -38,6 +38,8 @@ h3 { font-size: 1.5rem; }
   background: $paper; border: 1px solid $line; border-radius: $radius-lg;
 }
 
+.text-ivory { color: $ivory !important; }
+
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
   @media (max-width: $breakpoint-sm-max) { grid-template-columns: 1fr; gap: 36px; } }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
@@ -47,7 +49,7 @@ h3 { font-size: 1.5rem; }
   @media (max-width: $breakpoint-xs-max) { grid-template-columns: 1fr; } }
 
 // Bottoni brand (da usare con <q-btn class="btn-brand ...">)
-.btn-brand { min-height: 48px; padding: 0 26px; font-weight: 600; letter-spacing: 0; }
+.btn-brand { min-height: 48px; padding: 0 26px; font-weight: 700; letter-spacing: 0; }
 
 // Focus visibile
 :focus-visible { outline: 3px solid $dark; outline-offset: 2px; }
