@@ -184,7 +184,7 @@ async function copyIban() {
 
   &__footer {
     margin-top: auto;
-    padding-top: 26px;
+    padding-top: 28px;
   }
 
   &__cta {
